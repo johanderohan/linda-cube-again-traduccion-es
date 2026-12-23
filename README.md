@@ -12,7 +12,7 @@ japonesa para aplicarlo.
 
 ## Estado
 
-Última versión: **[v1.0](../../releases/tag/v1.0)**, la primera.
+Última versión: **[v1.1](../../releases/tag/v1.1)**.
 
 | Parte | Estado |
 |---|---|
@@ -36,7 +36,7 @@ Detalles técnicos:
 Se quedan como en el original:
 
 - El logotipo del título y los créditos finales del personal.
-- La voz y los rótulos grabados dentro de los vídeos, que no llevan subtítulos.
+- Las voces originales y los rótulos de vídeo salvo las dos cartelas iniciales del Arca.
 - La crónica del epílogo, que el juego monta con piezas de palabras dibujadas.
 
 ### Comprobaciones y trabajo pendiente
@@ -73,6 +73,7 @@ Limitaciones conocidas:
 
 ## Cambios
 
+- **v1.1** (23-12-2026): 266 subtítulos y cartelas en 19 vídeos. Se conserva el audio y se recomprimen los fotogramas necesarios. La transcripción automática del japonés sigue pendiente de revisión de oído.
 - **v1.0** (02-10-2026): primera versión.
 
 ## Cómo aplicar el parche
@@ -98,7 +99,7 @@ Limitaciones conocidas:
 4. Aplica el parche con una de estas herramientas:
    - **Windows**: [Delta Patcher](https://github.com/marco-calautti/DeltaPatcher/releases)
    - **Linux / macOS**: `xdelta3 -d -s "original.bin" parche.xdelta "Linda3 Again (ES).bin"`
-5. Comprueba que el BIN resultante tiene el MD5 **`23e31fdaed0da201cb198ad2ec216126`** (v1.0).
+5. Comprueba que el BIN resultante tiene el MD5 **`ae1522c53f2e4688cdc20eef4d76cdea`** (v1.1).
 6. Crea un CUE para el nuevo BIN, por ejemplo `Linda3 Again (ES).cue`:
 
    ```
